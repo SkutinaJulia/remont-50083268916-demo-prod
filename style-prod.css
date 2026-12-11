@@ -220,3 +220,9 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 /* Custom theme: readable totals */
 .s-total b { color: var(--c-accent-deep); }
 .s-range input { accent-color: var(--c-accent-deep); }
+
+/* Full-height hero photo */
+@media (min-width: 961px) {
+  .s-hero { min-height: min(calc(100svh - 64px), 900px); }
+  .s-widget { align-content: space-between; }
+}
