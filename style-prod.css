@@ -201,3 +201,18 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-dock .s-btn { flex: 1; min-height: 48px; font-size: .88rem; padding: 0 .9em; white-space: nowrap; }
   .s-dock .s-btn:first-child { flex: 1.7; }
 }
+
+/* Юлия: низ главного фото = низ всей формы. */
+@media (min-width: 961px) {
+  .s-hero { align-items: stretch; padding-top: 24px; padding-bottom: 32px; }
+  .s-hero__widget { position: static; align-self: stretch; }
+  .s-hero__text { display: flex; flex-direction: column; min-width: 0; }
+  .s-hero h1 { font-size: clamp(30px, 2.8vw, 40px); }
+  .s-hero .s-eyebrow { margin-bottom: 12px; }
+  .s-hero .s-lead { margin-top: 12px; font-size: 16px; }
+  .s-hero .s-ticks { margin-top: 16px; gap: 8px; font-size: 15px; }
+  .s-hero .s-rating { margin-top: 14px; }
+  .s-hero__photo { position: relative; flex: 1; min-height: 180px; margin-top: 20px; }
+  .s-hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+  .s-widget { padding: 20px; gap: 14px; height: 100%; }
+}
