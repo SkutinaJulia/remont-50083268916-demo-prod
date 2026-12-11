@@ -216,3 +216,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-hero__photo img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
   .s-widget { padding: 20px; gap: 14px; height: 100%; }
 }
+
+/* Custom theme: readable totals */
+.s-total b { color: var(--c-accent-deep); }
+.s-range input { accent-color: var(--c-accent-deep); }
